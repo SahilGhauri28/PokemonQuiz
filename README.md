@@ -1,4 +1,4 @@
-This quiz is a python application which asks the user some questions to find otu which starter pokemon they are.
+This quiz is a python application which asks the user some questions to find out which starter pokemon they are.
 
 You can either be
 1. snivy
