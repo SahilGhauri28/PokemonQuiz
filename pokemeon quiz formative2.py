@@ -25,12 +25,15 @@ def pokemon_questions():
 
             if answer == "A":
                 snivy += 1
+                break
 
             elif answer == "B":
                 torchic += 1
+                break
 
             elif answer == "C":
                 piplup += 1
+                break
 
             else:
                 print("Please select a correct option")
