@@ -10,5 +10,5 @@ Requirements.
 You will need python 3.9 or latest.
 
 How to run
-1. downlaod the file,
+1. download the file,
 2. open cmd and copy and paste the code
