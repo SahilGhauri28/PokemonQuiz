@@ -9,3 +9,6 @@ You can either be
 Requirements.
 You will need python 3.9 or latest.
 
+How to run
+1. downlaod the file,
+2. open cmd and copy and paste the code
